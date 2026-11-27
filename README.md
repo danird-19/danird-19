@@ -2,7 +2,6 @@
 <p align="center">
   <img src="BannerV01.png" width="100%">
 </p>
-
 💼 Abierta a oportunidades laborales: Análisis de Datos y Business Intelligence (BI).
 
 🌱 Actualmente estoy aprendiendo: Power BI, procesos ETL y visualización de datos.
