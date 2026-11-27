@@ -1,6 +1,7 @@
 ### 👋 **¡Hola! Soy Daniela Ruiz**
 
 🎓 Estudiante de Ingeniería de Sistemas e Informática en la Universidad Tecnológica del Perú (UTP), cursando el octavo ciclo y orientada al análisis de datos y la inteligencia de negocios.
+⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 
 💼 Abierta a oportunidades laborales: Análisis de Datos y Business Intelligence (BI).
 
