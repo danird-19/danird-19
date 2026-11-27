@@ -10,5 +10,5 @@
 
 📊 Áreas de interés: Análisis de datos, inteligencia de negocios y toma de decisiones basada en datos.
 
-📫 Contáctame: danielaruizdelgado49@gmail.com.
+📫 Contáctame: danielaruizdelgado49@gmail.com / +51 943 610 207.
 
