@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="banner.png" width="100%">
+  <img src="BannerV01.png" width="100%">
 </p>
 
 💼 Abierta a oportunidades laborales: Análisis de Datos y Business Intelligence (BI).
