@@ -1,16 +1,14 @@
-## Hi there 👋
+👋 ¡Hola! Soy Daniela Ruiz
 
-<!--
-**danird-19/danird-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería de Sistemas e Informática en la Universidad Tecnológica del Perú (UTP), cursando el octavo ciclo y orientada al análisis de datos y la inteligencia de negocios.
 
-Here are some ideas to get you started:
+💼 Abierta a oportunidades laborales: Análisis de Datos y Business Intelligence (BI).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Actualmente estoy aprendiendo: Power BI, procesos ETL y visualización de datos.
+
+💻 Habilidades técnicas: Excel, SQL, PostgreSQL y estadística aplicada.
+
+📊 Áreas de interés: Análisis de datos, inteligencia de negocios y toma de decisiones basada en datos.
+
+📫 Contáctame: @danielaruizdelgado49@gmail.com.
+
