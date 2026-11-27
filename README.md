@@ -12,3 +12,5 @@
 
 📫 Contáctame: danielaruizdelgado49@gmail.com / +51 943 610 207.
 
+🥀 [Discord] (https://discord.com/users/737042097303191693)
+
