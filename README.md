@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="imagen_2026-11-27_213408045.png" width="100%">
+  <img src="Banner_ReadMe_V01" width="100%">
 </p>
 <p align="center">
   <img src="imagen_2026-11-27_214757207.png" width="100%">
