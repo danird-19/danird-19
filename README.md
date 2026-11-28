@@ -5,27 +5,7 @@
 <p align="center">
   <img src="imagen_2026-11-27_214757207.png" width="100%">
 </p>
-💻 Herramientas y habilidades
-- Excel y Power BI.
-- SQL y PostgreSQL.
-- Procesos ETL.
-- Estadística aplicada.
-- Visualización y análisis de datos.
-
-💼 Intereses profesionales
-- Abierta a oportunidades laborales.
-- Análisis de Datos.
-- Business Intelligence (BI).
-- Automatización de reportes.
-- Toma de decisiones basada en datos.
-
-📫 Contáctame: danielaruizdelgado49@gmail.com
-
-🥀 Discord: https://discord.com/users/737042097303191693
-
-## 💻 Tech Stack
-
-<div align="left">
+<div align="center">
 
 ![Excel](https://img.shields.io/badge/Excel-B8B0A0?style=for-the-badge&logo=microsoftexcel&logoColor=181818)
 ![Power BI](https://img.shields.io/badge/Power%20BI-887878?style=for-the-badge&logo=powerbi&logoColor=F2C811)
@@ -41,3 +21,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=B8B0B0)
 
 </div>
+
+📫 Contáctame: danielaruizdelgado49@gmail.com
+
+🥀 Discord: https://discord.com/users/737042097303191693
