@@ -3,29 +3,38 @@
   <img src="BannerV01.png" width="100%">
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="450" valign="top">
-      <h3>🌸 Herramientas y habilidades</h3>
-      <ul>
-        <li>Excel y Power BI.</li>
-        <li>SQL y PostgreSQL.</li>
-        <li>Procesos ETL.</li>
-        <li>Estadística aplicada.</li>
-        <li>Visualización y análisis de datos.</li>
-      </ul>
-    </td>
-    <td width="450" valign="top">
-      <h3>🌸 Intereses profesionales</h3>
-      <ul>
-        <li>Análisis de Datos.</li>
-        <li>Business Intelligence (BI).</li>
-        <li>Automatización de reportes.</li>
-        <li>Toma de decisiones basada en datos.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+  <style>
+    text {
+      font-family: Arial, sans-serif;
+      fill: #24292f;
+      font-size: 16px;
+    }
+    .titulo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc; }
+    }
+  </style>
+
+  <text x="10" y="25" class="titulo">💻 Herramientas y habilidades</text>
+  <text x="20" y="60">• Excel y Power BI.</text>
+  <text x="20" y="90">• SQL y PostgreSQL.</text>
+  <text x="20" y="120">• Procesos ETL.</text>
+  <text x="20" y="150">• Estadística aplicada.</text>
+  <text x="20" y="180">• Visualización y análisis de datos.</text>
+
+  <text x="460" y="25" class="titulo">💼 Intereses profesionales</text>
+  <text x="470" y="60">• Abierta a oportunidades laborales.</text>
+  <text x="470" y="90">• Análisis de Datos.</text>
+  <text x="470" y="120">• Business Intelligence (BI).</text>
+  <text x="470" y="150">• Automatización de reportes.</text>
+  <text x="470" y="180">• Toma de decisiones basada en datos.</text>
+</svg>
+
+<img src="./habilidades.svg" width="100%" alt="Habilidades e intereses profesionales">
 
 📫 Contáctame: danielaruizdelgado49@gmail.com
 
