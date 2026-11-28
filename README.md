@@ -25,12 +25,14 @@
   <img src="imagen_2026-11-27_222208863.png" width="100%">
 </p>
 
+<div align="center">
 <a href="mailto:danielaruizdelgado49@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  <img src="https://img.shields.io/badge/Gmail-282828?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
 <a href="https://discord.com/users/737042097303191693">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  <img src="https://img.shields.io/badge/Discord-484048?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
 </a>
 <a href="https://wa.me/51943610207">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  <img src="https://img.shields.io/badge/WhatsApp-B8B0B0?style=for-the-badge&logo=whatsapp&logoColor=333333" alt="WhatsApp">
 </a>
+</div>
