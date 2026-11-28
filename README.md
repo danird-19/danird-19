@@ -26,4 +26,6 @@
 </p>
 
 💌 danielaruizdelgado49@gmail.com
-[![Discord](https://shields.io)](https://discord.gg) https://discord.com/users/737042097303191693
+👾 https://discord.com/users/737042097303191693
+📞 + 51 943 610 207
+📩 https://api.whatsapp.com/send/?phone=51943610207&text&type=phone_number&app_absent=0
