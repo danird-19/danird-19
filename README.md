@@ -21,7 +21,9 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=B8B0B0)
 
 </div>
+<p align="center">
+  <img src="imagen_2026-11-27_222208863.png" width="100%">
+</p>
 
-📫 Contáctame: danielaruizdelgado49@gmail.com
-
-🥀 Discord: https://discord.com/users/737042097303191693
+💌 danielaruizdelgado49@gmail.com
+[![Discord](https://shields.io)](https://discord.gg) https://discord.com/users/737042097303191693
