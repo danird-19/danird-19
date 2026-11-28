@@ -2,13 +2,31 @@
 <p align="center">
   <img src="BannerV01.png" width="100%">
 </p>
-💼 Abierta a oportunidades laborales: Análisis de Datos y Business Intelligence (BI).
 
-🌱 Actualmente estoy aprendiendo: Power BI, procesos ETL y visualización de datos.
-
-💻 Habilidades técnicas: Excel, SQL, PostgreSQL y estadística aplicada.
-
-📊 Áreas de interés: Análisis de datos, inteligencia de negocios y toma de decisiones basada en datos.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Herramientas y habilidades</h3>
+      <ul>
+        <li>Excel y Power BI.</li>
+        <li>SQL y PostgreSQL.</li>
+        <li>Procesos ETL.</li>
+        <li>Estadística aplicada.</li>
+        <li>Visualización y análisis de datos.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Intereses profesionales</h3>
+      <ul>
+        <li>Abierta a oportunidades laborales.</li>
+        <li>Análisis de Datos.</li>
+        <li>Business Intelligence (BI).</li>
+        <li>Automatización de reportes.</li>
+        <li>Toma de decisiones basada en datos.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 📫 Contáctame: danielaruizdelgado49@gmail.com
 
