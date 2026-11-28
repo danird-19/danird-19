@@ -3,10 +3,10 @@
   <img src="BannerV01.png" width="100%">
 </p>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>💻 Herramientas y habilidades</h3>
+    <td width="450" valign="top">
+      <h3>🌸 Herramientas y habilidades</h3>
       <ul>
         <li>Excel y Power BI.</li>
         <li>SQL y PostgreSQL.</li>
@@ -15,10 +15,9 @@
         <li>Visualización y análisis de datos.</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-      <h3>💼 Intereses profesionales</h3>
+    <td width="450" valign="top">
+      <h3>🌸 Intereses profesionales</h3>
       <ul>
-        <li>Abierta a oportunidades laborales.</li>
         <li>Análisis de Datos.</li>
         <li>Business Intelligence (BI).</li>
         <li>Automatización de reportes.</li>
