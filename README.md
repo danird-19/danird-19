@@ -5,7 +5,19 @@
 <p align="center">
   <img src="imagen_2026-11-27_214757207.png" width="100%">
 </p>
-  
+💻 Herramientas y habilidades
+- Excel y Power BI.
+- SQL y PostgreSQL.
+- Procesos ETL.
+- Estadística aplicada.
+- Visualización y análisis de datos.
+
+💼 Intereses profesionales
+- Abierta a oportunidades laborales.
+- Análisis de Datos.
+- Business Intelligence (BI).
+- Automatización de reportes.
+- Toma de decisiones basada en datos.
 
 📫 Contáctame: danielaruizdelgado49@gmail.com
 
