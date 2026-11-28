@@ -26,6 +26,9 @@
 </p>
 
 💌 danielaruizdelgado49@gmail.com
-👾 https://discord.com/users/737042097303191693
+<a href="https://discord.com/users/737042097303191693">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+</a>
+
 📞 + 51 943 610 207
 📩 https://api.whatsapp.com/send/?phone=51943610207&text&type=phone_number&app_absent=0
