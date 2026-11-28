@@ -35,4 +35,7 @@
 <a href="https://wa.me/51943610207">
   <img src="https://img.shields.io/badge/WhatsApp-B8B0B0?style=for-the-badge&logo=whatsapp&logoColor=333333" alt="WhatsApp">
 </a>
+  <a href="URL_DE_TU_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-504848?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 </div>
