@@ -2,22 +2,9 @@
 <p align="center">
   <img src="imagen_2026-11-27_213408045.png" width="100%">
 </p>
-
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
-  <style>
-    text {
-      font-family: Arial, sans-serif;
-      fill: #24292f;
-      font-size: 16px;
-    }
-    .titulo {
-      font-size: 20px;
-      font-weight: bold;
-    }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #f0f6fc; }
-    }
-  </style>
+<p align="center">
+  <img src="imagen_2026-11-27_214528800.png" width="100%">
+</p>
   
 
 📫 Contáctame: danielaruizdelgado49@gmail.com
