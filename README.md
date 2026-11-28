@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="BannerV01.png" width="100%">
+  <img src="imagen_2026-11-27_213408045.png" width="100%">
 </p>
 
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
