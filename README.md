@@ -3,7 +3,7 @@
   <img src="Banner_ReadMe_V01" width="100%">
 </p>
 <p align="center">
-  <img src="imagen_2026-11-27_214757207.png" width="100%">
+  <img src="HHerramientasYH_V01" width="100%">
 </p>
 <div align="center">
 
@@ -22,7 +22,7 @@
 
 </div>
 <p align="center">
-  <img src="imagen_2026-11-27_222208863.png" width="100%">
+  <img src="Conoceme_V01" width="100%">
 </p>
 
 <div align="center">
